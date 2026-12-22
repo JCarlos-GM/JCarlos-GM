@@ -1,28 +1,33 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Juan Carlos Govea Magaña — Full Stack, IoT, Firmware"/>
+<img src="./assets/hero.svg" width="100%" alt="Juan Carlos Govea Magaña: Full Stack, IoT, Firmware y gemelos digitales"/>
 
 <br/>
 
+<img src="https://img.shields.io/badge/InnovaTecNM_2026-3er_lugar_nacional-e3262e?style=flat-square&labelColor=0a0a0a"/>
 <a href="https://nexaqua.com.mx"><img src="https://img.shields.io/badge/NexAquA-en_producción-e3262e?style=flat-square&labelColor=0a0a0a"/></a>
+<img src="https://img.shields.io/badge/monitoreo_industrial-en_desarrollo-3a3a3a?style=flat-square&labelColor=0a0a0a"/>
 <a href="https://polenshoes.com"><img src="https://img.shields.io/badge/Polen-finalizado-3a3a3a?style=flat-square&labelColor=0a0a0a"/></a>
 <a href="https://ressly.com.mx"><img src="https://img.shields.io/badge/Ressly-finalizado-3a3a3a?style=flat-square&labelColor=0a0a0a"/></a>
-<img src="https://img.shields.io/badge/InnovaTecNM-etapa_nacional-3a3a3a?style=flat-square&labelColor=0a0a0a"/>
 <img src="https://komarev.com/ghpvc/?username=JCarlos-GM&style=flat-square&color=3a3a3a&label=visitas"/>
 
 </div>
 
 ## Sobre mí
 
-Estudio Ingeniería en Sistemas Computacionales en el TecNM La Piedad. Trabajo en todas las capas de un sistema: diseño la PCB, escribo el firmware y construyo la API, el dashboard, la app móvil y el asistente de voz que los conecta.
+Estudio Ingeniería en Sistemas Computacionales en el TecNM La Piedad. Me gusta hacer el sistema completo: diseño la placa, escribo el firmware y construyo la API, el panel web, la app móvil y el gemelo digital que lo une todo.
 
-Ahora mismo estoy dedicado a **NexAquA**, que está en producción y compite en la etapa nacional de InnovaTecNM. Antes entregué **Polen** y **Ressly**, ambos terminados.
+Con **NexAquA** quedamos en **tercer lugar nacional de InnovaTecNM 2026**. Ahora estoy desarrollando un sistema de monitoreo para tornos y fresadoras convencionales que dice cuánto trabaja de verdad cada máquina.
 
-## NexAquA
+<img src="./assets/logro.svg" width="100%" alt="Tercer lugar nacional en InnovaTecNM 2026 con NexAquA: etapa local, regional y nacional"/>
 
-Sistema IoT de monitoreo hídrico para MiPyMEs agroindustriales. Si un nodo detecta una fuga, la *Defensa Activa* cierra la válvula en menos de 250 ms sin depender de la nube.
+<img src="./assets/ahora.svg" width="100%" alt="Monitoreo industrial: nodos ESP32 en tornos y fresadoras, gateway Raspberry Pi 5, centro de control con gemelo digital 3D y OEE, app para operadores y trazabilidad por lote"/>
 
-<img src="./assets/nexaqua-flow.svg" width="100%" alt="Flujo de datos de NexAquA: sensores, nodos ESP32, broker MQTT, API REST, alertas, HMI Raspberry Pi, ARIA, Dashboard y App Android"/>
+<img src="./assets/nexaqua.svg" width="100%" alt="NexAquA: sensores, nodos ESP32, broker MQTT, API REST, alertas, app Android, dashboard, ARIA y HMI Raspberry Pi"/>
+
+<details>
+<summary><b>Repositorios de NexAquA</b></summary>
+<br/>
 
 | | Repositorio | Descripción |
 |:-:|:--|:--|
@@ -32,6 +37,8 @@ Sistema IoT de monitoreo hídrico para MiPyMEs agroindustriales. Si un nodo dete
 | <img src="https://cdn.simpleicons.org/react/8c8c8c" width="18"/> | [Dashboard](https://github.com/JCarlos-GM/NexAquA-Dashboard) | Panel de gerencia: widgets, mapas, ROI y exportación PDF/Excel<br/><sub>React · shadcn/ui · Recharts</sub> |
 | <img src="https://cdn.simpleicons.org/android/8c8c8c" width="18"/> | [App Android](https://github.com/JCarlos-GM/NexAquA-Android-App) | Operación en campo: alertas, calibración y aprovisionamiento por QR<br/><sub>Java · Retrofit · Firebase</sub> |
 | <img src="https://cdn.simpleicons.org/python/8c8c8c" width="18"/> | [ARIA](https://github.com/JCarlos-GM/NexAquA-ARIA) | Asistente de voz con el contexto de la empresa, procesamiento local<br/><sub>Python · faster-whisper · Ollama</sub> |
+
+</details>
 
 ## Proyectos entregados
 
@@ -54,7 +61,7 @@ Sistema IoT de monitoreo hídrico para MiPyMEs agroindustriales. Si un nodo dete
 
 ## Stack
 
-<img src="./assets/stack.svg" width="100%" alt="Stack por capas: IA y voz, interfaces, despliegue, backend y datos, comunicación, firmware y hardware"/>
+<img src="./assets/stack.svg" width="100%" alt="Stack del circuito a la pantalla: hardware, firmware, comunicación, backend, interfaces, despliegue e IA"/>
 
 ## Actividad
 
